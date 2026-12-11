@@ -1,0 +1,12 @@
+@echo off
+rem Ouvre l'interface web de rproxy a travers un tunnel SSH.
+rem A adapter : utilisateur et adresse de la VM.
+set "SERVEUR=utilisateur@192.168.1.10"
+set "PORT=8080"
+
+echo Connexion a %SERVEUR% ...
+echo Ouvrez ensuite l'adresse http://127.0.0.1:%PORT%/?token=... affichee ci-dessous.
+echo Ctrl+C pour arreter l'interface.
+echo.
+ssh -t -o ExitOnForwardFailure=yes -L 127.0.0.1:%PORT%:127.0.0.1:%PORT% %SERVEUR% sudo /usr/local/bin/rproxy ui --port %PORT%
+pause
