@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="R-Proxy" width="260"></p>
 
-# rproxy
+# R-Proxy
 
 Gère des reverse proxies Nginx sur Debian, en ligne de commande ou avec une
 interface web ouverte à la demande à travers SSH. Pas de PHP, de base de
